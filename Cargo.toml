@@ -8,8 +8,8 @@ members = [
 [workspace.dependencies]
 jiff = { version = "1.0", default-features = false, features = ["std", "alloc"] }
 tokio = { version = "1", features = ["macros", "rt"] }
-wasmtime = "51.0.0"
-wasmtime-wasi = "51.0.0"
+wasmtime = "52.0.1"
+wasmtime-wasi = "52.0.1"
 wit-bindgen = "0.64.0"
 
 [profile.release]
